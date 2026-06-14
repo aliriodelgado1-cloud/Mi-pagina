@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Mi Página Interactiva</title>
+<style>                                                    body {
+        background-color: #282a36;                         color: #f8f8f2;
+        font-family: sans-serif;
+    text-align: center;                                padding-top: 50px;
+    transition: background 0.5s ease; /* Hace que el cambio de color sea suave */
+      }
+    h1 {
+    color: #50fa7b;
+       }                                               button {
+    background-color: #ff79c6;                         color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: bold;
+    }
+    button:active {
+    transform: scale(0.95); /* Efecto de hundido al tocarlo */
+      }
+</style>
+</head>
+<body>
+<h1>¡Hola desde Termux y Micro!</h1>  <p>Esta página ahora tiene un diseño oscuro muy genial.</p>
+      <!-- Aquí agregamos el botón -->
+<button onclick="cambiarColor()">¡Tócame!</button>
+      <!-- Aquí empieza el código JavaScript -->
+<script>
+        function cambiarColor() {
+     // Genera un color al azar
+    const colores = ['#ff5555', '#ffb86c', '#f1fa8c', '#bd93f9', '#8be9fd', '#282a36'];
+        const colorAleatorio = colores[Math.floor(Math.random() * colores.length)];
+     // Aplica el color al fondo de la página
+        document.body.style.backgroundColor = colorAleatorio;
+       }
+</script>
+</body>
+</html>
